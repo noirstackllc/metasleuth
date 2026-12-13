@@ -1,8 +1,16 @@
 # MetaSleuth
 
+[![PyPI](https://img.shields.io/pypi/v/metasleuth-osint)](https://pypi.org/project/metasleuth-osint/) [![GitHub](https://img.shields.io/badge/source-GitHub-181717)](https://github.com/noirstackllc/metasleuth)
+
 An offline, read-only metadata inspection CLI for local images, PDFs, and Office Open XML documents. Designed for OSINT, privacy reviews, and digital forensics education.
 
 > **License:** Free-to-use proprietary, no modifications or redistribution without permission. Not open source.
+
+## Install
+
+```bash
+pip install metasleuth-osint
+```
 
 ## Install for development
 
@@ -52,5 +60,10 @@ secret. Ordinary branch pushes never publish a release.
 
 ## License
 
-Copyright © 2026 Noir Stack LLC. Licensed under the
-[Proprietary Software License — Free Use, No Modification](LICENSE).
+Copyright © 2026 Hira Barton and Noir Stack LLC. Licensed under the
+[Proprietary Software License - Free Use, No Modification](https://github.com/noirstackllc/metasleuth/blob/main/LICENSE).
+
+## Notice
+
+Copyright (c) 2026 Hira Barton and Noir Stack LLC. All rights reserved. See
+[NOTICE](https://github.com/noirstackllc/metasleuth/blob/main/NOTICE).
