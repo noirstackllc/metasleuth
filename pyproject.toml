@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "metasleuth-osint"
-version = "0.1.2"
+version = "0.1.3"
 description = "Offline metadata extraction for images, PDFs, and Office documents"
 readme = "README.md"
 requires-python = ">=3.10"
@@ -25,6 +25,8 @@ metasleuth = "metasleuth.cli:app"
 Homepage = "https://noirstack.com"
 Repository = "https://github.com/noirstackllc/metasleuth"
 Issues = "https://github.com/noirstackllc/metasleuth/issues"
+GitLab = "https://git.noirstack.com/noirstack-public/metasleuth"
+Changelog = "https://github.com/noirstackllc/metasleuth/blob/main/CHANGELOG.md"
 License = "https://github.com/noirstackllc/metasleuth/blob/main/LICENSE"
 Notice = "https://github.com/noirstackllc/metasleuth/blob/main/NOTICE"
 
